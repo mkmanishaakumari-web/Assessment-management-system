@@ -1,0 +1,49 @@
+{
+  "as_hr_02": {
+    "title": "Health & Fitness Report",
+    "sections": [
+      {
+        "title": "Key Body Vitals",
+        "fields": [
+          { "label": "Overall Accuracy", "path": "accuracy" },
+          { "label": "Heart Rate", "path": "vitalsMap.vitals.heart_rate" },
+          { "label": "BP Systolic", "path": "vitalsMap.vitals.bp_sys" },
+          { "label": "BP Diastolic", "path": "vitalsMap.vitals.bp_dia" }
+        ]
+      },
+      {
+        "title": "Body Composition",
+        "fields": [
+          { "label": "BMI", "path": "bodyCompositionData.BMI" },
+          { "label": "Body Fat %", "path": "bodyCompositionData.BFC" }
+        ]
+      }
+    ],
+    "classifications": {
+      "BMI": [
+        { "min": 0, "max": 18.4, "label": "Underweight" },
+        { "min": 18.5, "max": 24.9, "label": "Normal" },
+        { "min": 25, "max": 29.9, "label": "Overweight" },
+        { "min": 30, "max": 100, "label": "Obese" }
+      ]
+    }
+  },
+  "as_card_01": {
+    "title": "Cardiac Assessment Report",
+    "sections": [
+      {
+        "title": "Key Body Vitals",
+        "fields": [
+          { "label": "Overall Accuracy", "path": "accuracy" },
+          { "label": "Heart Rate", "path": "vitalsMap.vitals.heart_rate" }
+        ]
+      },
+      {
+        "title": "Cardiovascular Endurance",
+        "fields": [
+          { "label": "Jog Test Time (s)", "path": "exercises[?id==235].setList[0].time" }
+        ]
+      }
+    ]
+  }
+}
